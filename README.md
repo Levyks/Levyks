@@ -36,7 +36,7 @@ console.log(myself);
 ```json
 {
     "name": "Levy Barbosa",
-    "age": 22,
+    "age": 23,
     "from": "Fortaleza/Brazil",
     "studying": "Computer Science@IFCE",
     "website": "https://levyks.com"
